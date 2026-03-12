@@ -1,0 +1,14 @@
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.GeneratedMSBuildEditorConfig.editorconfig
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.AssemblyInfoInputs.cache
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.AssemblyInfo.cs
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.csproj.CoreCompileInputs.cache
+Z:\2026\programacion\tp0\bin\Debug\net8.0\tp0.exe
+Z:\2026\programacion\tp0\bin\Debug\net8.0\tp0.deps.json
+Z:\2026\programacion\tp0\bin\Debug\net8.0\tp0.runtimeconfig.json
+Z:\2026\programacion\tp0\bin\Debug\net8.0\tp0.dll
+Z:\2026\programacion\tp0\bin\Debug\net8.0\tp0.pdb
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.dll
+Z:\2026\programacion\tp0\obj\Debug\net8.0\refint\tp0.dll
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.pdb
+Z:\2026\programacion\tp0\obj\Debug\net8.0\tp0.genruntimeconfig.cache
+Z:\2026\programacion\tp0\obj\Debug\net8.0\ref\tp0.dll
